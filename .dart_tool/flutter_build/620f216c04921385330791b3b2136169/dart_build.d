@@ -1,0 +1,1 @@
+ C:\\Users\\burak.000\\StudioProjects\\richapp\\.dart_tool\\flutter_build\\620f216c04921385330791b3b2136169\\dart_build_result.json: 

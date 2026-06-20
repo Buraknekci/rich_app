@@ -1,0 +1,1 @@
+ C:\\Users\\burak.000\\StudioProjects\\richapp\\.dart_tool\\flutter_build\\54fb418259e681130d26c52a9957b5d6\\native_assets.json: 
